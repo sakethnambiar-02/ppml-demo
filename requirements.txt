@@ -1,0 +1,7 @@
+streamlit
+tenseal
+scikit-learn
+pandas
+numpy
+matplotlib
+dp-accounting
